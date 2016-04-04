@@ -1,0 +1,5 @@
+Welcome to the Eclipse SmartHome wiki!
+
+This Wiki does not contain any official documentation of the Eclipse SmartHome framework.
+
+It contains only some developer notes.
