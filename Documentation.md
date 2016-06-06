@@ -9,8 +9,8 @@ gem22 install jekyll --version "=2.5.3"
 
 If the binaries (jekyll) is not in your path you can use `export PATH="${PATH}:${HOME}/.gem/ruby/2.2.0/bin"`
 
-Now change into to the `docs` directory.
-Build the documentation: `mvn clean install`
-Serve the documentation: `jekyll serve`
+* Change into to the `docs` directory.
+* Build the documentation: `mvn clean install`
+* Serve the documentation: `jekyll serve`
 
 Now you can access http://localhost:4000 in the browser and enjoy the most recent documentation.
