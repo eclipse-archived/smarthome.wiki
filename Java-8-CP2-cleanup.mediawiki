@@ -3,3 +3,4 @@ There are some cleanups that could be done after we migrate the JVM requirements
 * [https://github.com/eclipse/smarthome/pull/1201]
 * [https://github.com/eclipse/smarthome/pull/2320#issuecomment-253907800]
 * [https://github.com/eclipse/smarthome/pull/2334]
+* [https://github.com/eclipse/smarthome/pull/2334/files] (Replace Convertible interface by a default implementation on State)
