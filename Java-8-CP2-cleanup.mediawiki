@@ -5,10 +5,11 @@ There are some cleanups that could be done after we migrate the JVM requirements
 * [https://github.com/eclipse/smarthome/pull/1201]
 * [https://github.com/eclipse/smarthome/pull/2320#issuecomment-253907800]
 * [https://github.com/eclipse/smarthome/pull/2334] (Replace Convertible interface by a default implementation on State)
+* Take a look at cron-utils again: https://github.com/jmrozanec/cron-utils
 
 == Type annotations ==
-* Use <s>JSR-305 (<code>@Nonnull</code> and <code>@Nullable</code>)</s> org.eclipse.jdt.annotation (<code>@NonNull</code> and <code>@Nullable</code>) type annotations
 
-Why Eclipse JDT Annotations instead of the JSR-305 (for null or non-null)?
-* Retention policy is class and not runtime
-* You can annotate the member type of a collection
+We should have a look at <code>@Nonnull</code> and <code>@Nullable</code> type annotations.
+
+There are different packages that provides that annotation.
+I think we could use the Checker Framework ones.
