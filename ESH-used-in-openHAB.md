@@ -19,3 +19,10 @@ Check whith PRs are included in your ESH build:
 
 Try to find the respective commit ID the build is based on:
 * https://github.com/eclipse/smarthome/commits/master
+
+# FAQ
+
+> Why not considering in the nightly build of openHAB the up-to-date version from Eclipse SmartHome?
+
+* Because that would continuously break the openHAB distribution.
+* The build is trigger manually to keep the disruptions low.
