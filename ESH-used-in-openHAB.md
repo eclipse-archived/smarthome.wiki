@@ -1,0 +1,21 @@
+# Which ESH base is used in my openHAB instance
+
+## Find ESH timestamp
+
+Find the timestamp of the ESH build used in your openHAB instance:
+
+```text
+openhab> list -s | grep smarthome
+ 92 | Active   |  80 | 0.9.0.201611181452    | org.eclipse.smarthome.config.core
+...
+```
+
+## Check changes
+
+Check whith PRs are included in your ESH build:
+* https://hudson.eclipse.org/smarthome/job/SmartHomeDistribution-Stable/changes
+
+## Check commit ID
+
+Try to find the respective commit ID the build is based on:
+* https://github.com/eclipse/smarthome/commits/master
