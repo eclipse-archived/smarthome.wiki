@@ -6,8 +6,6 @@ While there is no proper documentation yet available, I though it's a good idea 
 
 This is how I got the scripted rule support running within the IDE.
 
-### JavaScript 
-
 Include the following bundles in the launch config:
 
 ```
@@ -29,17 +27,21 @@ Add this as a VM argument in the launch config:
 -Dorg.osgi.framework.bundle.parent=ext 
 ```
 
-Scripts are searched for in `conf/automation/jsr223`. The following `example.js` worked for me:
+Scripts are searched for in `conf/automation/jsr223`.
+
+### JavaScript 
+
+The following `example.js` worked for me:
 
 ```js
 'use strict';
 
-se.importPreset("RuleSupport")
-se.importPreset("RuleSimple")
+scriptExtension.importPreset("RuleSupport")
+scriptExtension.importPreset("RuleSimple")
 
 var sRule = new SimpleRule(){
     execute: function( module, input){
-        print("################ module:", module);
+        print("Hello World from JavaScript");
     }
 };
 
@@ -58,5 +60,23 @@ automationManager.addRule(sRule);
 
 ### Jython
 
-To be figured out 😉 
+Download jython-standalone-x.y.z.jar from http://www.jython.org/downloads.html
 
+Add this library to the "Bootstrap entries" on the main page of the launch config by simply putting it's full path there.
+
+The following `example.py` worked for me:
+
+```python
+scriptExtension.importPreset("RuleSupport")
+scriptExtension.importPreset("RuleSimple")
+
+
+class myRule(SimpleRule):
+    def execute(self, module, inputs):
+        print "Hello World from Jython"
+
+sRule = myRule()
+sRule.setTriggers([Trigger("aTimerTrigger", "timer.GenericCronTrigger", Configuration({"cronExpression": "0/15 * * * * ?"}))])
+
+automationManager.addRule(sRule)
+```
