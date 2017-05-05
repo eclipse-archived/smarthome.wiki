@@ -68,7 +68,7 @@ automationManager.addRule(sRule);
 
 Download jython-standalone-x.y.z.jar from http://www.jython.org/downloads.html
 
-Add this library to the "Bootstrap entries" on the main page of the launch config by simply putting it's full path there.
+Add this library to the "Bootstrap entries" on the main page of the launch config by simply putting it with its full path there.
 
 The following `example.py` worked for me:
 
