@@ -2,6 +2,12 @@
 
 While there is no proper documentation yet available, I though it's a good idea to collect some knowledge here as a start.
 
+Further readings with much more advanced examples:
+
+https://github.com/smerschjohann/docker-oh2-jsr223
+https://github.com/lewie/openhab2-javascript
+
+
 ## IDE
 
 This is how I got the scripted rule support running within the IDE.
