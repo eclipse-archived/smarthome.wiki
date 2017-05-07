@@ -42,8 +42,8 @@ The following `example.js` worked for me:
 ```js
 'use strict';
 
-scriptExtension.importPreset("RuleSupport")
-scriptExtension.importPreset("RuleSimple")
+scriptExtension.importPreset("RuleSupport");
+scriptExtension.importPreset("RuleSimple");
 
 var sRule = new SimpleRule(){
     execute: function( module, input){
