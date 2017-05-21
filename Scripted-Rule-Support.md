@@ -5,10 +5,16 @@ While there is no proper documentation yet available, I though it's a good idea 
 Further readings with much more advanced examples:
 
 * https://github.com/smerschjohann/docker-oh2-jsr223
+* https://github.com/steve-bate/openhab2-jython
 * https://github.com/lewie/openhab2-javascript
 
 
-## IDE
+## Install in nightly openHAB 2 Build
+- Install Build
+- Create the directory *[openHAB-folder]/conf/automation/jsr223* and copy your scripts into it.
+- Run openHAB and install *Rule Engine (Experimental)*
+
+## Install in IDE
 
 This is how I got the scripted rule support running within the IDE.
 
@@ -28,10 +34,13 @@ org.eclipse.smarthome.automation.module.script
 ```
 
 Add this as a VM argument in the launch config:
+*[openHAB-folder]/runtime/bin/[setenv|setenv.bat]*
 
 ```
 -Dorg.osgi.framework.bundle.parent=ext 
 ```
+
+
 
 Scripts are searched for in `conf/automation/jsr223`.
 
