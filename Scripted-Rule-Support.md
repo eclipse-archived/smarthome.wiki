@@ -4,9 +4,9 @@ While there is no proper documentation yet available, I though it's a good idea 
 
 Further readings with much more advanced examples:
 
-* https://github.com/smerschjohann/docker-oh2-jsr223
-* https://github.com/steve-bate/openhab2-jython
-* https://github.com/lewie/openhab2-javascript
+* Jython: https://github.com/smerschjohann/docker-oh2-jsr223
+* Jython: https://github.com/steve-bate/openhab2-jython
+* JavaScript: https://github.com/lewie/openhab2-javascript
 
 
 ## Install in nightly openHAB 2 Build
