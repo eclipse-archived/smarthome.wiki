@@ -12,7 +12,7 @@ Further readings with much more advanced examples:
 ## Install in nightly openHAB 2 Build
 - Install Build
 - Create the directory *[openHAB-folder]/conf/automation/jsr223* and copy your scripts into it.
-- Run openHAB and install *Rule Engine (Experimental)*
+- Run openHAB, in *Paper UI* go to *Add-ons>MISC* and install *Rule Engine (Experimental)* 
 
 ## Install in IDE
 
