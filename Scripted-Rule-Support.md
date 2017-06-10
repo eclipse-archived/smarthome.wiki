@@ -95,3 +95,10 @@ sRule.setTriggers([Trigger("aTimerTrigger", "timer.GenericCronTrigger", Configur
 
 automationManager.addRule(sRule)
 ```
+## Install on debian (using nightly deb package from repo)
+
+* install openhab2 using the debian package (version 2.1+)
+* Create the directory /etc/openhab2/automation/jsr223 and copy your scripts into it.
+* Run openHAB, in Paper UI go to Add-ons>MISC and install Rule Engine (Experimental)
+* From http://www.jython.org/downloads.html download jython-standalone-x.y.z.jar to the directory: `/usr/share/openhab2/runtime/lib/boot/`.
+* Restart openhab2: `service openhab2 restart`
