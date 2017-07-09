@@ -1,9 +1,9 @@
 ### Table of Contents
 
- * [Scripted Rule Support](#Scripted-Rule-Support)
- * [Install in nightly openHAB 2 Build](#Install-in-nightly-openHAB-2-Build)
- * [Install in IDE](#Install-in-IDE)
- * [Install on debian](#Install-on-debian)
+ * [Scripted Rule Support](#scripted-rule-support)
+ * [Install in nightly openHAB 2 Build](#install-in-nightly-openhab-2-build)
+ * [Install in IDE](#install-in-ide)
+ * [Install on debian](#install-on-debian)
 
 # Scripted Rule Support
 
