@@ -130,7 +130,8 @@ sRule.setTriggers([new Trigger("aTimerTrigger", "timer.GenericCronTrigger", new 
 
 automationManager.addRule(sRule)
 ```
-## Install on debian (using nightly deb package from repo)
+## Install on debian 
+(using nightly deb package from repo)
 
 * install openhab2 using the debian package (version 2.1+)
 * Create the directory /etc/openhab2/automation/jsr223 and copy your scripts into it.
