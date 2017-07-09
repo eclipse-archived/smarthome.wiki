@@ -1,3 +1,10 @@
+### Table of Contents
+
+ * [Scripted Rule Support](#Scripted-Rule-Support)
+ * [Install in nightly openHAB 2 Build](#Install-in-nightly-openHAB-2-Build)
+ * [Install in IDE](#Install-in-IDE)
+ * [Install on debian](#Install-on-debian)
+
 # Scripted Rule Support
 
 While there is no proper documentation yet available, I though it's a good idea to collect some knowledge here as a start.
@@ -92,6 +99,34 @@ class myRule(SimpleRule):
 
 sRule = myRule()
 sRule.setTriggers([Trigger("aTimerTrigger", "timer.GenericCronTrigger", Configuration({"cronExpression": "0/15 * * * * ?"}))])
+
+automationManager.addRule(sRule)
+```
+
+### Groovy
+
+ 1. Download https://dl.bintray.com/groovy/maven/apache-groovy-binary-2.4.12.zip
+ 2. Extract /groovy-2.4.12/lib/groovy*.jar to /runtime/lib/ext
+ 3. Start runtime and install Rule Engine (Experimental) (Paper UI -> Add-ons -> Misc)
+ 4. Add example.groovy file to /conf/automation/jsr223 with the following contents:
+
+
+The following `example.groovy` worked for me:
+
+```groovy
+import org.eclipse.smarthome.automation.*
+import org.eclipse.smarthome.automation.module.script.rulesupport.shared.simple.*
+import org.eclipse.smarthome.config.core.Configuration
+
+scriptExtension.importPreset("RuleSupport")
+scriptExtension.importPreset("RuleSimple")
+
+def sRule = new SimpleRule() {
+    Object execute(Action module, Map<String, ?> inputs) {
+        println("Hello World from Groovy")
+    }
+}
+sRule.setTriggers([new Trigger("aTimerTrigger", "timer.GenericCronTrigger", new Configuration([cronExpression: "0/15 * * * * ?"]))])
 
 automationManager.addRule(sRule)
 ```
