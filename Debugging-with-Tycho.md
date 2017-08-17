@@ -8,6 +8,8 @@ mvn clean install -DdebugPort=8000
 
 # Access to the OSGi console during test execution
 
+Sometimes it could be helpful to inspect the state of the OSGi runtime, e.g. to see why some bundles are not resolved or why some services are not satisfied. 
+
 ### Extra dependencies
 
 ```
@@ -105,4 +107,4 @@ Then you can
 telnet localhost 1234
 ```
 
-to the OSGi console and use it as usual.
+to the OSGi console and use it as usual. Combine with the debug parameter above and set a break point in order to get sufficient time for the analysis.
