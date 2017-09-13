@@ -30,3 +30,8 @@ Comments like "ensure correct usage" should be seen as "if the Eclipse IDE nulln
 * As long as we are in a transition phase it could be hard work to annotate the whole class. As long as the whole class cannot be annotated to use a default annotation we are allowed to use `@Nullable` and `@NonNull` annotations for return types, parameter types etc. As soon as it is possible to set the default annotation for the class all redundant usages of `@NonNull` should be removed.
 * `@NonNull` and `@Nullable` will be (not only in the transition phase but all the time) allowed for generic type arguments. So we could mark that e.g. a map must contain only non-null values of a collection does not contain a nullable entry etc.
 * We are using the Eclipse External Annotation support to add annotations for the JRE and third party libraries.
+
+## Latest summary (3)
+
+* Classes should be annotated by `@NonNullByDefault` and return types, parameter types, generic types etc. are annotated with `@Nullable` only. There is no need for a `@NonNull` annotation because it is set as default.
+* We are using the Eclipse External Annotation support to add annotations for the JRE and third party libraries.
