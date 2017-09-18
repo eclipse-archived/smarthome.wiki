@@ -1,0 +1,1 @@
+https://github.com/eclipse/smarthome/pull/4177#discussion_r138828738
