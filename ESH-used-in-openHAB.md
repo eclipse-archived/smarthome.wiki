@@ -13,7 +13,7 @@ openhab> list -s | grep smarthome
 ## Check changes
 
 Check whith PRs are included in your ESH build:
-* https://hudson.eclipse.org/smarthome/job/SmartHomeDistribution-Stable/changes
+* https://ci.eclipse.org/smarthome/job/SmartHomeDistribution-Stable/changes
 
 ## Check commit ID
 
