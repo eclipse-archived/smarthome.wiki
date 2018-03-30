@@ -2,12 +2,12 @@
 
 This is a short summary about serial communication implementations and about compatible wrappers.
 
-* [nrjavaserial]: `org.eclipse.smarthome.io.transport.serial.rxtx`
-* [dkcomm]: `org.eclipse.smarthome.io.transport.serial.javacomm`
-* [purejavacomm]: needs to be checked
-* [jSerialComm]: needs to be checked
-* [serial.io]: needs to be checked
-* [java-simple-serial-connector]: needs to be checked
+* impl. [nrjavaserial]: `org.eclipse.smarthome.io.transport.serial.rxtx`
+* impl. [dkcomm]: `org.eclipse.smarthome.io.transport.serial.javacomm`
+* impl. [purejavacomm]: needs to be checked
+* impl. [jSerialComm]: needs to be checked
+* impl. [serial.io]: needs to be checked
+* impl. [java-simple-serial-connector]: needs to be checked
 
 
 
