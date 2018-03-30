@@ -8,6 +8,7 @@ This is a short summary about serial communication implementations and about com
 * impl. [jSerialComm]: needs to be checked
 * impl. [serial.io]: needs to be checked
 * impl. [java-simple-serial-connector]: needs to be checked
+* impl. [spsw]: needs to be checked
 
 
 
@@ -21,3 +22,4 @@ Have also a look at: https://github.com/eclipse/smarthome/pull/5313#discussion_r
 [jSerialComm]: https://github.com/Fazecast/jSerialComm/blob/be4eb53/src/main/java/com/fazecast/jSerialComm/SerialPort.java#L744
 [serial.io]: https://serialio.com/products/serialport/JavaDoc/Serialio/SerialPort.html#setTimeoutRx(int)
 [java-simple-serial-connector]: https://github.com/scream3r/java-simple-serial-connector/blob/e56d39f/src/java/jssc/SerialPort.java
+[spsw]: https://github.com/aploese/spsw
