@@ -47,8 +47,6 @@ Add this as a VM argument in the launch config:
 -Dorg.osgi.framework.bundle.parent=ext 
 ```
 
-
-
 Scripts are searched for in `conf/automation/jsr223`.
 
 ### JavaScript 
@@ -61,20 +59,20 @@ The following `example.js` worked for me:
 scriptExtension.importPreset("RuleSupport");
 scriptExtension.importPreset("RuleSimple");
 
-var sRule = new SimpleRule(){
-    execute: function( module, input){
-        print("Hello World from JavaScript");
+var sRule = new SimpleRule() {
+    execute: function( module, input) {
+        print("This is a 'hello world!' from a Javascript rule.");
     }
 };
 
 sRule.setTriggers([
-        new Trigger(
-            "aTimerTrigger", 
-            "timer.GenericCronTrigger", 
+    TriggerBuilder.create()
+        .withId("aTimerTrigger")
+        .withTypeUID("timer.GenericCronTrigger")
+        .withConfiguration(
             new Configuration({
-                "cronExpression": "0/15 * * * * ?"
-            })
-        )
+                "cronExpression": "0 * * * * ?"
+            })).build()
     ]);
 
 automationManager.addRule(sRule);
@@ -126,7 +124,13 @@ def sRule = new SimpleRule() {
         println("Hello World from Groovy")
     }
 }
-sRule.setTriggers([new Trigger("aTimerTrigger", "timer.GenericCronTrigger", new Configuration([cronExpression: "0/15 * * * * ?"]))])
+sRule.setTriggers([
+    TriggerBuilder.create()
+        .withId("aTimerTrigger")
+        .withTypeUID("timer.GenericCronTrigger")
+        .withConfiguration(new Configuration([cronExpression: "0 * * * * ?"]))
+        .build()
+    ])
 
 automationManager.addRule(sRule)
 ```
