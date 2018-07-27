@@ -90,13 +90,20 @@ The following `example.py` worked for me:
 scriptExtension.importPreset("RuleSupport")
 scriptExtension.importPreset("RuleSimple")
 
-
 class myRule(SimpleRule):
     def execute(self, module, inputs):
-        print "Hello World from Jython"
+        print "This is a 'hello world!' from Jython rule."
 
 sRule = myRule()
-sRule.setTriggers([Trigger("aTimerTrigger", "timer.GenericCronTrigger", Configuration({"cronExpression": "0/15 * * * * ?"}))])
+sRule.setTriggers([
+    TriggerBuilder.create()
+        .withId("aTimerTrigger")
+        .withTypeUID("timer.GenericCronTrigger")
+        .withConfiguration(
+            Configuration({
+                "cronExpression": "0 * * * * ?"
+            })).build()
+    ])
 
 automationManager.addRule(sRule)
 ```
