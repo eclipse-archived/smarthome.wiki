@@ -15,3 +15,4 @@ This should be a living document, so every committer/reviewer is free to add stu
 1. handler.initialize() to return fast and set a valid/correct Thing status
 1. use of lambdas for runnables
 1. include new bundles in build, p2 feature and karaf feature
+1. Handle REFRESH commands
