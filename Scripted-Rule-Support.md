@@ -7,7 +7,7 @@
 
 # Scripted Rule Support
 
-While there is no proper documentation yet available, I though it's a good idea to collect some knowledge here as a start.
+Basic scripted rule support documentation can be found at https://www.openhab.org/docs/configuration/jsr223.html.
 
 Further readings with much more advanced examples:
 
