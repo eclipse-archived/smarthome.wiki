@@ -1,5 +1,7 @@
 # Which ESH base is used in my openHAB instance
 
+__Note__: Since version 2.5, openHAB is NOT based on ESH anymore, so the information below does not apply to it!
+
 ## Find ESH timestamp
 
 Find the timestamp of the ESH build used in your openHAB instance:
